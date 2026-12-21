@@ -2,6 +2,7 @@ node_modules/
 .env
 .env.*
 !.env.example
+firebase/
 android/.gradle/
 android/local.properties
 android/app/build/
@@ -12,3 +13,4 @@ ios/DerivedData/
 android/app/google-services.json
 *.keystore
 *.jks
+firebase/google-services.json
