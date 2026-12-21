@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+        <title>Omni — No connection</title>
+        <link rel="stylesheet" href="./offline.css" />
+    </head>
+    <body>
+        <main>
+            <img src="./omni-icon-192.png" alt="" width="56" height="56" />
+            <h1>No connection</h1>
+            <p>Omni needs an internet connection to load. Check your connection and try again.</p>
+            <button id="retry" type="button">Try again</button>
+        </main>
+        <script>
+            document.getElementById("retry").addEventListener("click", function () {
+                // URL de produção: o servidor remoto pode ter falhado só no arranque.
+                window.location.href = "https://app.omnios.pt/";
+            });
+        </script>
+    </body>
+</html>
